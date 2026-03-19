@@ -1,108 +1,133 @@
-/* 1. CONFIGURACIÓN BÁSICA (Box Model) */
+/* =========================================
+   1. RESET Y CONFIGURACIÓN GLOBAL
+   ========================================= */
 * {
-    /* Entendiendo box-sizing: que los bordes no ensanchen el div */
-    box-sizing: border-box; 
+    box-sizing: border-box; /* Teoría: que los bordes no sumen tamaño */
     margin: 0;
     padding: 0;
 }
 
 :root {
     --verde-starbucks: #006241;
+    --verde-oscuro: #1e3932;
     --verde-claro: #d4e9e2;
-    --negro-suave: #212121;
-    --blanco-puro: #ffffff;
+    --crema-suave: #f7f7f7;
+    --blanco: #ffffff;
+    --negro: #000000;
 }
 
-/* 2. HERENCIA: Aplicamos la fuente al body para que todos la hereden */
 body {
     font-family: 'Roboto', sans-serif;
-    color: var(--negro-suave);
-    line-height: 1.6;
-    background-color: #f7f7f7;
+    color: #212121;
+    line-height: 1.5;
+    background-color: var(--blanco);
+    /* Dejamos espacio arriba para que la navbar fija no tape el contenido */
+    padding-top: 100px;
 }
 
-/* 3. POSITION FIXED: Barra siempre arriba */
+/* =========================================
+   2. NAVBAR (TEORÍA: FIXED Y FLEXBOX)
+   ========================================= */
 .barra-navegacion {
-    position: fixed;
+    position: fixed; /* Siempre visible arriba */
     top: 0;
     width: 100%;
     height: 100px;
-    background-color: var(--blanco-puro);
-    display: flex; /* FLEXBOX: Alineación principal */
-    justify-content: space-between;
+    background-color: var(--blanco);
+    display: flex;
+    justify-content: space-between; /* Logo a la izq, botones a la der */
     align-items: center;
     padding: 0 40px;
-    z-index: 1000;
+    z-index: 1000; /* Encima de todo */
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
-.lado-izquierdo {
+.bloque-izquierdo {
     display: flex;
     align-items: center;
-    gap: 30px; /* Espacio entre logo y links */
+    gap: 30px;
 }
 
 .el-logo {
     width: 50px;
 }
 
-.menu-principal a {
-    text-decoration: none;
-    color: var(--negro-suave);
-    font-weight: 700;
-    letter-spacing: 1px; /* Propiedad de fuentes */
-    font-size: 13px;
-    margin-right: 15px;
+.menu-enlaces {
+    display: flex;
+    gap: 20px;
 }
 
-/* 4. HOVER: Interacción humana */
-.menu-principal a:hover {
+.menu-enlaces a {
+    text-decoration: none;
+    color: var(--negro);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.menu-enlaces a:hover {
     color: var(--verde-starbucks);
 }
 
-.lado-derecho {
+.bloque-derecho {
     display: flex;
-    gap: 15px;
+    align-items: center;
+    gap: 20px;
 }
 
-/* 5. ESPECIFICIDAD: El ID le gana a la clase */
-.boton-negro {
-    background-color: black;
-    color: white;
-    border: 1px solid black;
+.enlace-tienda {
+    text-decoration: none;
+    color: var(--negro);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* BOTONES REALES (ESTILO HUMANO) */
+.boton-nav {
+    text-decoration: none;
     padding: 8px 20px;
     border-radius: 50px;
     font-weight: bold;
-    cursor: pointer;
+    border: 1px solid var(--negro);
+    color: var(--negro);
+    transition: 0.3s;
 }
 
+.boton-negro {
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+/* ESPECIFICIDAD: el ID le gana a la clase */
 #boton-especial-login {
-    background-color: white !important; /* Usando !important como en la teoría */
-    color: black;
+    background-color: var(--blanco) !important;
 }
 
-/* 6. BANNER CON POSITION RELATIVE Y ABSOLUTE */
-.contenedor-del-sitio {
-    margin-top: 100px; /* Espacio para que no lo tape la barra fija */
+.boton-nav:hover {
+    background-color: rgba(0,0,0,0.05);
 }
 
-.banner-principal {
+/* =========================================
+   3. SECCIÓN HERO Y BANNERS (50/50)
+   ========================================= */
+.banner-hero {
     background-color: var(--verde-claro);
-    padding: 80px 40px;
-    position: relative; /* Padre relativo */
+    padding: 60px 20px;
     text-align: center;
+    position: relative; /* Para la etiqueta absoluta */
+    margin: 20px;
 }
 
-.etiqueta-flotante {
-    position: absolute; /* Hijo absoluto */
+.etiqueta-nueva {
+    position: absolute;
     top: 20px;
-    right: 40px;
+    right: 20px;
     background-color: #eb81a5;
     color: white;
     padding: 5px 15px;
     border-radius: 5px;
-    font-size: 12px;
     font-weight: bold;
+    font-size: 12px;
 }
 
 .boton-verde-redondo {
@@ -114,61 +139,252 @@ body {
     font-weight: bold;
     margin-top: 20px;
     cursor: pointer;
-    transition: 0.3s;
 }
 
-.boton-verde-redondo:hover {
-    background-color: #004d33;
+/* TARJETAS HORIZONTALES (CASO PRÁCTICO FLEXBOX) */
+.tarjeta-horizontal {
+    display: flex; /* Alineación de dos columnas */
+    align-items: center;
+    margin: 40px 20px;
+    background-color: var(--verde-claro);
+    overflow: hidden;
 }
 
-/* 7. FLEXBOX PARTE 2: Grid de productos */
-.seccion-de-productos {
+.columna-texto {
+    flex: 1; /* Ocupa la mitad */
+    padding: 40px;
+    text-align: center;
+}
+
+.columna-imagen {
+    flex: 1; /* Ocupa la otra mitad */
+    height: 400px;
+}
+
+.columna-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Para que la imagen no se estire feo */
+}
+
+.boton-outline {
+    background: transparent;
+    border: 1px solid var(--verde-starbucks);
+    color: var(--verde-starbucks);
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* =========================================
+   4. GRID DE PRODUCTOS
+   ========================================= */
+.grid-productos {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.contenedor-grid {
     display: flex;
     flex-wrap: wrap; /* Para que bajen si no caben */
     justify-content: center;
     gap: 30px;
-    padding: 50px 20px;
+    margin-top: 30px;
 }
 
-.tarjeta-producto {
-    display: flex;
-    flex-direction: column;     
-    justify-content: space-between; 
-    background: white;
+.item-producto {
     width: 300px;
+    background: white;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
 }
-.tarjeta-producto img {
+
+.item-producto img {
     width: 100%;
-    height: 200px; 
-    object-fit: cover; 
-    border-radius: 8px;
-    background-color: #eee; 
+    height: 250px;
+    object-fit: contain;
 }
 
-/* 8. POSITION STICKY: Se queda pegado al subir */
-.aviso-pegajoso {
+/* =========================================
+   5. STICKY Y FOOTER
+   ========================================= */
+.aviso-puntos {
     position: sticky;
-    top: 100px; /* Justo debajo de la barra fixed */
-    background-color: #1e3932;
+    top: 100px; /* Se pega debajo de la navbar */
+    background-color: var(--verde-oscuro);
     color: white;
-    text-align: center;
     padding: 15px;
-    font-weight: bold;
-    z-index: 900;
-}
-
-.relleno-para-scroll {
-    height: 800px; /* Para poder probar el scroll */
-    padding: 50px;
     text-align: center;
+    font-weight: bold;
+    z-index: 500;
 }
 
-.pie-de-pagina {
-    background-color: white;
+.pie-completo {
+    background-color: var(--blanco);
+    padding: 60px 40px;
+    border-top: 1px solid #ddd;
+    margin-bottom: 80px; /* Espacio para que las cookies no tapen el pie */
+}
+
+.enlaces-footer {
+    display: flex;
+    gap: 100px;
+    margin-bottom: 40px;
+}
+
+.columna-footer h4 { margin-bottom: 20px; }
+.columna-footer a { 
+    display: block; 
+    text-decoration: none; 
+    color: #666; 
+    margin-bottom: 10px; 
+}
+
+/* COOKIES (FIXED) */
+.cookie-footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #222;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2000;
+}
+
+.cookie-accept {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* =========================================
+   6. RESPONSIVE (MEDIA QUERIES)
+   ========================================= */
+@media (max-width: 768px) {
+    .barra-navegacion {
+        padding: 0 20px;
+    }
+    
+    .menu-enlaces, .enlace-tienda {
+        display: none; /* Escondemos links en móvil como el real */
+    }
+
+    .tarjeta-horizontal {
+        flex-direction: column; /* Apilamos imagen y texto */
+    }
+
+    .columna-imagen {
+        width: 100%;
+        height: 250px;
+    }
+
+    .enlaces-footer {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+/* --- ARREGLO DE PROMOCIONES (FASE 2) --- */
+.promociones-dobles {
+    display: flex; /* Pone las dos cajas lado a lado[cite: 5, 6] */
+    gap: 20px;
+    padding: 40px 5%;
+    background-color: var(--blanco);
+}
+
+.promo-caja {
+    flex: 1; /* Hace que ambas midan lo mismo */
     padding: 40px;
     text-align: center;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Colores específicos de las capturas reales */
+.promo-caja.verde {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+.promo-caja.crema {
+    background-color: var(--verde-claro);
+    color: var(--negro);
+}
+
+.promo-caja h3 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+/* Estilo de los botones dentro de las promociones */
+.boton-blanco-outline, .boton-negro-outline {
+    background: transparent;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.boton-blanco-outline { border: 1px solid var(--blanco); color: var(--blanco); }
+.boton-negro-outline { border: 1px solid var(--negro); color: var(--negro); }
+
+/* --- ARREGLO DEL FOOTER DETALLADO --- */
+.pie-completo {
+    padding: 60px 5%;
+    background-color: var(--blanco);
     border-top: 1px solid #ddd;
+}
+
+.enlaces-footer {
+    display: flex; /* Alinea las columnas horizontalmente[cite: 5] */
+    gap: 80px;
+    margin-bottom: 40px;
+}
+
+.columna-footer h4 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.columna-footer a {
+    display: block;
+    text-decoration: none;
+    color: #666;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.columna-footer a:hover { text-decoration: underline; }
+
+/* Iconos de Redes Sociales */
+.redes-sociales {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.redes-sociales span {
+    background: black;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
 }

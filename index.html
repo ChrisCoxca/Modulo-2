@@ -3,79 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Starbucks - Clon Semana 1</title>
+    <title>Starbucks Clon - Proyecto Fase 2</title>
     
+    <!-- Fuentes de Google (Roboto) -->
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="/css/style.css">
+    <!-- Enlace al CSS (Lo crearemos en el siguiente paso) -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- POSITION FIXED: La barra que siempre nos sigue -->
+    <!-- BARRA DE NAVEGACIÓN (Navbar)[cite: 5, 8] -->
     <header class="barra-navegacion">
-        <div class="lado-izquierdo">
+        <div class="bloque-izquierdo">
             <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png" alt="Logo Starbucks" class="el-logo">
-            <nav class="menu-principal">
-                <a href="#">MENÚ</a>
-                <a href="#">RECOMPENSAS</a>
-                <a href="#">CURIOSIDADES</a>
+            <nav class="menu-enlaces">
+                <a href="index.html">INICIO</a>
+                <a href="menu.html">MENÚ</a>
+                <a href="rewards.html">REWARDS</a>
             </nav>
         </div>
         
-        <div class="lado-derecho">
-            <button class="boton-transparente">Encontrar tienda</button>
-            <!-- ID para demostrar ESPECIFICIDAD -->
-            <button id="boton-especial-login" class="boton-negro">Ingresar</button>
-            <button class="boton-negro">Únete ahora</button>
+        <div class="bloque-derecho">
+            <a href="#" class="enlace-tienda">Localiza tu tienda</a>
+            <a href="login.html" id="boton-especial-login" class="boton-nav">Inicia Sesión</a>
+            <a href="registro.html" class="boton-nav boton-negro">Únete Ahora</a>
         </div>
     </header>
 
-    <main class="contenedor-del-sitio">
+    <main class="contenedor-principal">
         
-        <!-- POSITION RELATIVE para el aviso de "NUEVO" -->
-        <section class="banner-principal">
-            <div class="texto-del-banner">
+        <!-- SECCIÓN 1: HERO (Fase 1 conservada)[cite: 8] -->
+        <section class="banner-hero">
+            <div class="contenido-hero">
                 <h1>Un café para empezar bien</h1>
                 <p>Nuestras bebidas de temporada ya están aquí. Ven por la tuya.</p>
                 <button class="boton-verde-redondo">Pedir ahora</button>
             </div>
-            <!-- POSITION ABSOLUTE: La etiqueta flotante -->
-            <span class="etiqueta-flotante">¡NUEVO!</span>
+            <span class="etiqueta-nueva">¡NUEVO!</span>
         </section>
 
-        <!-- FLEXBOX: Distribución de productos -->
-        <section class="seccion-de-productos">
-            <div class="tarjeta-producto">
-                <img src="https://www.starbucksathome.com/es/sites/default/files/2024-10/Caramel%20Macchiato_1842x1542_No%20Shadow.png" alt="Cafe 1">
-                <h3>Caramel Macchiato</h3>
-                <p>El clásico que nunca falla para tus mañanas.</p>
-            </div>
-            <div class="tarjeta-producto">
-                <img src="https://cms.starbucks.co.id/storage/image/temporary/summernote_image_1648476021.jpg" alt="Cafe 2">
-                <h3>Frappuccino Chips</h3>
-                <p>Algo dulce para refrescar tu tarde con amigos.</p>
-            </div>
-            <div class="tarjeta-producto">
-                <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?q=80&w=500" alt="Cafe 3">
-                <h3>Expresso Intenso</h3>
-                <p>Para los que buscan el sabor puro del grano.</p>
+        <!-- SECCIÓN 2: CARDS HORIZONTALES (Nuevas de Fase 2) -->
+        <section class="seccion-destacados">
+            
+            <!-- Tarjeta Lavanda -->
+            <article class="tarjeta-horizontal">
+                <div class="columna-texto">
+                    <h2>Un regreso que sabe a Lavanda</h2>
+                    <p>¡Tus favoritos regresaron! Ven por tu Lavanda Latte, Lavanda Latte Helado o Frappuccino.</p>
+                    <button class="boton-outline">Saber más</button>
+                </div>
+                <div class="columna-imagen">
+                    <img src="https://www.starbucks.es/sites/starbucks-es-pwa/files/styles/rich_content_media_style/public/2025-02/PortadaRichContent.jpg.webp?itok=3vNPsZUS" alt="Bebida Lavanda">
+                </div>
+            </article>
+
+            <!-- Tarjeta Proteína -->
+            <article class="tarjeta-horizontal">
+                <div class="columna-imagen">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Am1RMCoq6dc7IKvDmKaghe_OUVxpfErGwg&s" alt="Bebida Proteína">
+                </div>
+                <div class="columna-texto color-crema">
+                    <h2>¡Hola PROTEína!</h2>
+                    <p>Dale un plus a tus días con un Vainilla Protein Latte o un Matcha Protein Latte.</p>
+                    <button class="boton-outline">Descubre más</button>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- SECCIÓN 3: GRID DE PRODUCTOS (Fase 1 conservada)[cite: 8] -->
+        <section class="grid-productos">
+            <h2>Bebidas de temporada</h2>
+            <div class="contenedor-grid">
+                <div class="item-producto">
+                    <img src="https://www.starbucksathome.com/es/sites/default/files/2024-10/Caramel%20Macchiato_1842x1542_No%20Shadow.png" alt="Caramel">
+                    <h3>Caramel Macchiato</h3>
+                    <p>El clásico que nunca falla.</p>
+                </div>
+                <div class="item-producto">
+                    <img src="https://cms.starbucks.co.id/storage/image/temporary/summernote_image_1648476021.jpg" alt="Frappuccino">
+                    <h3>Frappuccino Chips</h3>
+                    <p>Refrescante y dulce.</p>
+                </div>
+                <div class="item-producto">
+                    <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?q=80&w=500" alt="Expresso">
+                    <h3>Expresso Intenso</h3>
+                    <p>Sabor puro del grano.</p>
+                </div>
             </div>
         </section>
 
-        <!-- STICKY: Un aviso que se queda pegado al hacer scroll en esta sección -->
-        <div class="aviso-pegajoso">
+        <!-- SECCIÓN 4: PROMOCIONES -->
+        <section class="promociones-dobles">
+            <div class="promo-caja verde">
+                <h3>Noticias Starbucks</h3>
+                <p>Consulta los eventos más recientes.</p>
+                <button class="boton-blanco-outline">Aquí</button>
+            </div>
+            <div class="promo-caja crema">
+                <h3>Conoce nuestras promociones</h3>
+                <p>Términos y condiciones.</p>
+                <button class="boton-negro-outline">Ver más</button>
+            </div>
+        </section>
+
+        <!-- AVISO PEGAJOSO (Sticky)[cite: 8] -->
+        <div class="aviso-puntos">
             ☕ ¡Recuerda que con tu tarjeta sumas puntos en cada compra!
         </div>
 
-        <section class="relleno-para-scroll">
-            <p>Sigue bajando para ver cómo funcionan los efectos...</p>
-        </section>
-
     </main>
 
-    <footer class="pie-de-pagina">
-        <p>&copy; 2026 Starbucks Clon - Proyecto Becalos</p>
+    <!-- PIE DE PÁGINA DETALLADO (Footer) -->
+    <footer class="pie-completo">
+        <div class="enlaces-footer">
+            <div class="columna-footer">
+                <h4>Sobre Nosotros</h4>
+                <a href="#">Trabaja con nosotros</a>
+                <a href="#">Historias Starbucks</a>
+            </div>
+            <div class="columna-footer">
+                <h4>Atención al cliente</h4>
+                <a href="#">Contáctanos</a>
+                <a href="#">Facturas Electrónicas</a>
+                <a href="#">Formas de comprar</a>
+            </div>
+        </div>
+        
+        <div class="redes-sociales">
+            <!-- Iconos simulados -->
+            <span>F</span> <span>I</span> <span>X</span> <span>Y</span>
+        </div>
+
+        <div class="links-legales">
+            <a href="#">Accesibilidad Web</a> | <a href="#">Aviso de Privacidad</a> | <a href="#">Condiciones de uso</a>
+            <p>© 2026 Starbucks Coffee Company. Todos los derechos reservados.</p>
+        </div>
     </footer>
+
+    <!-- FOOTER DE COOKIES (Fixed)[cite: 5] -->
+    <div class="cookie-footer">
+        <p>Este sitio utiliza cookies para mejorar la experiencia. <a href="#">Más información</a>.</p>
+        <button class="cookie-accept">Acepto</button>
+    </div>
 
 </body>
 </html>
