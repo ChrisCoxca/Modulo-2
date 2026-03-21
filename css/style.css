@@ -1,6 +1,4 @@
-/* 1. CONFIGURACIÓN BÁSICA (Box Model) */
 * {
-    /* Entendiendo box-sizing: que los bordes no ensanchen el div */
     box-sizing: border-box; 
     margin: 0;
     padding: 0;
@@ -13,7 +11,6 @@
     --blanco-puro: #ffffff;
 }
 
-/* 2. HERENCIA: Aplicamos la fuente al body para que todos la hereden */
 body {
     font-family: 'Roboto', sans-serif;
     color: var(--negro-suave);
@@ -21,14 +18,13 @@ body {
     background-color: #f7f7f7;
 }
 
-/* 3. POSITION FIXED: Barra siempre arriba */
 .barra-navegacion {
     position: fixed;
     top: 0;
     width: 100%;
     height: 100px;
     background-color: var(--blanco-puro);
-    display: flex; /* FLEXBOX: Alineación principal */
+    display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 40px;
@@ -50,7 +46,7 @@ body {
     text-decoration: none;
     color: var(--negro-suave);
     font-weight: 700;
-    letter-spacing: 1px; /* Propiedad de fuentes */
+    letter-spacing: 1px;
     font-size: 13px;
     margin-right: 15px;
 }
@@ -65,7 +61,6 @@ body {
     gap: 15px;
 }
 
-/* 5. ESPECIFICIDAD: El ID le gana a la clase */
 .boton-negro {
     background-color: black;
     color: white;
@@ -77,11 +72,10 @@ body {
 }
 
 #boton-especial-login {
-    background-color: white !important; /* Usando !important como en la teoría */
+    background-color: white !important;
     color: black;
 }
 
-/* 6. BANNER CON POSITION RELATIVE Y ABSOLUTE */
 .contenedor-del-sitio {
     margin-top: 100px; /* Espacio para que no lo tape la barra fija */
 }
@@ -94,7 +88,7 @@ body {
 }
 
 .etiqueta-flotante {
-    position: absolute; /* Hijo absoluto */
+    position: absolute;
     top: 20px;
     right: 40px;
     background-color: #eb81a5;
@@ -121,7 +115,6 @@ body {
     background-color: #004d33;
 }
 
-/* 7. FLEXBOX PARTE 2: Grid de productos */
 .seccion-de-productos {
     display: flex;
     flex-wrap: wrap; /* Para que bajen si no caben */
@@ -148,7 +141,6 @@ body {
     background-color: #eee; 
 }
 
-/* 8. POSITION STICKY: Se queda pegado al subir */
 .aviso-pegajoso {
     position: sticky;
     top: 100px; /* Justo debajo de la barra fixed */
@@ -161,7 +153,7 @@ body {
 }
 
 .relleno-para-scroll {
-    height: 800px; /* Para poder probar el scroll */
+    height: 800px;
     padding: 50px;
     text-align: center;
 }
