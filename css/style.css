@@ -2,7 +2,7 @@
    1. RESET Y CONFIGURACIÓN GLOBAL
    ========================================= */
 * {
-    box-sizing: border-box; /* Teoría: que los bordes no sumen tamaño */
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
@@ -21,7 +21,6 @@ body {
     color: #212121;
     line-height: 1.5;
     background-color: var(--blanco);
-    /* Dejamos espacio arriba para que la navbar fija no tape el contenido */
     padding-top: 100px;
 }
 
@@ -29,16 +28,16 @@ body {
    2. NAVBAR (TEORÍA: FIXED Y FLEXBOX)
    ========================================= */
 .barra-navegacion {
-    position: fixed; /* Siempre visible arriba */
+    position: fixed;
     top: 0;
     width: 100%;
     height: 100px;
     background-color: var(--blanco);
     display: flex;
-    justify-content: space-between; /* Logo a la izq, botones a la der */
+    justify-content: space-between;
     align-items: center;
     padding: 0 40px;
-    z-index: 1000; /* Encima de todo */
+    z-index: 1000;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
@@ -82,7 +81,6 @@ body {
     font-size: 14px;
 }
 
-/* BOTONES REALES (ESTILO HUMANO) */
 .boton-nav {
     text-decoration: none;
     padding: 8px 20px;
@@ -98,7 +96,6 @@ body {
     color: var(--blanco);
 }
 
-/* ESPECIFICIDAD: el ID le gana a la clase */
 #boton-especial-login {
     background-color: var(--blanco) !important;
 }
@@ -114,7 +111,7 @@ body {
     background-color: var(--verde-claro);
     padding: 60px 20px;
     text-align: center;
-    position: relative; /* Para la etiqueta absoluta */
+    position: relative;
     margin: 20px;
 }
 
@@ -141,9 +138,8 @@ body {
     cursor: pointer;
 }
 
-/* TARJETAS HORIZONTALES (CASO PRÁCTICO FLEXBOX) */
 .tarjeta-horizontal {
-    display: flex; /* Alineación de dos columnas */
+    display: flex;
     align-items: center;
     margin: 40px 20px;
     background-color: var(--verde-claro);
@@ -151,20 +147,20 @@ body {
 }
 
 .columna-texto {
-    flex: 1; /* Ocupa la mitad */
+    flex: 1;
     padding: 40px;
     text-align: center;
 }
 
 .columna-imagen {
-    flex: 1; /* Ocupa la otra mitad */
+    flex: 1;
     height: 400px;
 }
 
 .columna-imagen img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Para que la imagen no se estire feo */
+    object-fit: cover;
 }
 
 .boton-outline {
@@ -188,10 +184,16 @@ body {
 
 .contenedor-grid {
     display: flex;
-    flex-wrap: wrap; /* Para que bajen si no caben */
+    flex-wrap: wrap;
     justify-content: center;
     gap: 30px;
     margin-top: 30px;
+}
+
+.contenedor-grid-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
 .item-producto {
@@ -213,7 +215,7 @@ body {
    ========================================= */
 .aviso-puntos {
     position: sticky;
-    top: 100px; /* Se pega debajo de la navbar */
+    top: 100px;
     background-color: var(--verde-oscuro);
     color: white;
     padding: 15px;
@@ -226,7 +228,7 @@ body {
     background-color: var(--blanco);
     padding: 60px 40px;
     border-top: 1px solid #ddd;
-    margin-bottom: 80px; /* Espacio para que las cookies no tapen el pie */
+    margin-bottom: 80px; 
 }
 
 .enlaces-footer {
@@ -267,6 +269,594 @@ body {
     font-weight: bold;
 }
 
+.encabezado-titulo {
+    padding: 40px 5%;
+}
+
+.tagline-verde {
+    color: var(--verde-starbucks);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.seccion-categoria {
+    padding: 20px 5%;
+    margin-bottom: 40px;
+}
+
+.nombre-categoria {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.linea-separadora {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+.grid-menu-circulos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-items: center;
+}
+
+.item-categoria {
+    text-align: center;
+    max-width: 200px;
+}
+
+.contenedor-circulo {
+    background-color: var(--verde-oscuro);
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.contenedor-circulo:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.contenedor-circulo img {
+    width: 80%;
+    height: auto;
+}
+
+.item-categoria p {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: var(--negro);
+}
+
+@media (max-width: 768px) {
+    .grid-menu-circulos {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-menu-circulos {
+        grid-template-columns: 1fr; 
+    }
+    
+    .contenedor-circulo {
+        width: 150px;
+        height: 150px;
+    }
+}
+/* =========================================
+   6. ESTILOS ESPECÍFICOS DE REWARDS (FASE 3)
+   ========================================= */
+
+:root {
+    --verde-rewards: #d4e9e2; 
+    --crema-rewards: #f3f1e7;
+    --blanco: #ffffff;
+    --negro: #000000;
+}
+
+.main-rewards {
+    padding-top: 100px;
+}
+
+.titulo-centrado {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitulo-centrado {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+    color: #666;
+}
+
+.hero-rewards {
+    display: flex;
+    align-items: center;
+    background-color: var(--verde-rewards);
+    padding: 60px 10%;
+    min-height: 500px;
+}
+
+.columna-texto-rewards {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.columna-texto-rewards h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.columna-texto-rewards p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.grupo-botones-rewards {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.boton-verde-rewards {
+    background-color: var(--verde-starbucks);
+    color: var(--blanco);
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.link-online {
+    color: var(--negro);
+    font-size: 1rem;
+}
+
+.columna-imagen-rewards {
+    flex: 1;
+}
+
+.columna-imagen-rewards img {
+    width: 100%;
+    height: auto;
+}
+
+.seccion-pasos-rewards, .seccion-extras {
+    padding: 80px 10%;
+    background-color: var(--blanco);
+}
+
+.cuadrícula-pasos, .cuadrícula-extras {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.paso-item, .extra-item {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.paso-item img, .extra-item img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 20px;
+}
+
+.paso-item h3, .extra-item h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.paso-item p, .extra-item p {
+    font-size: 1rem;
+    color: #444;
+}
+
+.seccion-favoritos {
+    padding: 60px 0;
+    background-color: var(--crema-rewards);
+}
+
+.selector-estrellas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+.tab-estrella {
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.estrella-mini {
+    color: #cba258; 
+}
+
+.tab-estrella.active::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--verde-starbucks);
+}
+
+.display-favorito {
+    display: flex;
+    align-items: center;
+    background-color: #f3f1e7;
+    margin-top: -40px;
+}
+
+.panel-imagen-favorito {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #d4e9e2;
+}
+
+.panel-imagen-favorito img {
+    width: 80%;
+    max-width: 300px;
+}
+
+.panel-texto-favorito {
+    flex: 1;
+    padding: 60px;
+    text-align: center;
+}
+
+.panel-texto-favorito h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .hero-rewards, .display-favorito {
+        flex-direction: column; 
+        text-align: center;
+    }
+    
+    .columna-texto-rewards {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+    
+    .cuadrícula-pasos, .cuadrícula-extras {
+        grid-template-columns: 1fr;
+    }
+    
+    .columna-texto-rewards h1 {
+        font-size: 2rem;
+    }
+    
+    .panel-texto-favorito {
+        padding: 40px 20px;
+    }
+}
+:root {
+    --teal-starbucks: #006241; 
+    --background-gray: #f7f7f7;
+    --text-dark: #212121;
+}
+
+.body-login {
+    background-color: var(--background-gray);
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header-login {
+    background: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo-centrado {
+    width: 50px;
+}
+
+.contenedor-principal-login {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 140px 20px 40px 20px; 
+}
+
+.tarjeta-login {
+    background: white;
+    padding: 50px;
+    width: 100%;
+    max-width: 500px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+    text-align: left;
+}
+
+.tarjeta-login h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.aviso-obligatorio {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.asterisco {
+    color: var(--teal-starbucks);
+    font-weight: bold;
+}
+
+.formulario-login {
+    margin-bottom: 40px;
+}
+
+.campo-input {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ccc;
+}
+
+.campo-input input {
+    width: 100%;
+    padding: 10px 0;
+    border: none; 
+    background: transparent;
+    font-size: 16px;
+    color: var(--text-dark);
+}
+
+.campo-input input:focus {
+    outline: none;
+    border-bottom: 2px solid var(--teal-starbucks); 
+}
+
+.link-teal {
+    color: var(--teal-starbucks);
+    text-decoration: underline;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.campo-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: #444;
+}
+
+.boton-teal-grande {
+    width: 100%;
+    background-color: var(--teal-starbucks);
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 98, 65, 0.3);
+    transition: 0.3s;
+}
+
+.boton-teal-grande:hover {
+    box-shadow: 0 6px 15px rgba(0, 98, 65, 0.4);
+}
+
+.cta-rewards-login {
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+    text-align: center;
+}
+
+.cta-rewards-login h4 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+}
+
+.cta-rewards-login p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.boton-blanco-outline {
+    display: inline-block;
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-blanco-outline:hover {
+    background-color: rgba(0,0,0,0.05);
+}
+
+@media (max-width: 600px) {
+    .tarjeta-login {
+        padding: 30px;
+        border-radius: 0; 
+    }
+    .contenedor-principal-login {
+        padding-top: 110px;
+        align-items: flex-start; 
+    }
+}
+
+.body-registro {
+    padding-top: 100px; 
+    overflow: hidden; 
+}
+
+.contenedor-dividido {
+    display: flex;
+    height: calc(100vh - 100px); 
+}
+
+.columna-verde-registro {
+    flex: 1; 
+    background-color: #1e3932;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.columna-verde-registro h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.columna-formulario-registro {
+    flex: 1; 
+    background-color: #f7f7f7;
+    padding: 60px 10%;
+    overflow-y: auto; 
+}
+
+.formulario-starbucks h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.formulario-starbucks h2 span {
+    font-size: 0.9rem;
+    font-weight: normal;
+    color: #666;
+}
+
+.instruccion {
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.campo-input-subrayado {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ccc;
+}
+
+.campo-input-subrayado label {
+    display: block;
+    font-size: 0.85rem;
+    color: #d62d20; 
+    margin-bottom: 5px;
+}
+
+.campo-input-subrayado input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 10px 0;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.campo-input-subrayado input:focus {
+    outline: none;
+    border-bottom: 2px solid var(--verde-starbucks);
+}
+
+.seccion-nacimiento {
+    margin: 50px 0;
+}
+
+.controles-fecha {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.controles-fecha select {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.boton-verde-starbucks {
+    background-color: var(--verde-starbucks);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 992px) {
+    .contenedor-dividido {
+        flex-direction: column; 
+        height: auto;
+    }
+    
+    .columna-verde-registro {
+        padding: 60px 0;
+    }
+    
+    .columna-formulario-registro {
+        overflow-y: visible;
+        padding: 40px 5%;
+    }
+}
 /* =========================================
    6. RESPONSIVE (MEDIA QUERIES)
    ========================================= */
@@ -276,11 +866,11 @@ body {
     }
     
     .menu-enlaces, .enlace-tienda {
-        display: none; /* Escondemos links en móvil como el real */
+        display: none;
     }
 
     .tarjeta-horizontal {
-        flex-direction: column; /* Apilamos imagen y texto */
+        flex-direction: column;
     }
 
     .columna-imagen {
@@ -292,18 +882,26 @@ body {
         flex-direction: column;
         gap: 30px;
     }
+
+    .contenedor-grid-productos {
+        grid-template-columns: 1fr; 
+    }
+    
+    .card-horizontal {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 }
 
-/* --- ARREGLO DE PROMOCIONES (FASE 2) --- */
 .promociones-dobles {
-    display: flex; /* Pone las dos cajas lado a lado[cite: 5, 6] */
+    display: flex;
     gap: 20px;
     padding: 40px 5%;
     background-color: var(--blanco);
 }
 
 .promo-caja {
-    flex: 1; /* Hace que ambas midan lo mismo */
+    flex: 1;
     padding: 40px;
     text-align: center;
     border-radius: 8px;
@@ -313,7 +911,6 @@ body {
     align-items: center;
 }
 
-/* Colores específicos de las capturas reales */
 .promo-caja.verde {
     background-color: var(--verde-oscuro);
     color: var(--blanco);
@@ -329,7 +926,6 @@ body {
     font-size: 24px;
 }
 
-/* Estilo de los botones dentro de las promociones */
 .boton-blanco-outline, .boton-negro-outline {
     background: transparent;
     padding: 10px 25px;
@@ -342,7 +938,6 @@ body {
 .boton-blanco-outline { border: 1px solid var(--blanco); color: var(--blanco); }
 .boton-negro-outline { border: 1px solid var(--negro); color: var(--negro); }
 
-/* --- ARREGLO DEL FOOTER DETALLADO --- */
 .pie-completo {
     padding: 60px 5%;
     background-color: var(--blanco);
@@ -350,7 +945,7 @@ body {
 }
 
 .enlaces-footer {
-    display: flex; /* Alinea las columnas horizontalmente[cite: 5] */
+    display: flex;
     gap: 80px;
     margin-bottom: 40px;
 }
@@ -370,7 +965,6 @@ body {
 
 .columna-footer a:hover { text-decoration: underline; }
 
-/* Iconos de Redes Sociales */
 .redes-sociales {
     display: flex;
     gap: 15px;

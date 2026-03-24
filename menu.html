@@ -3,92 +3,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú - Starbucks Clon</title>
-    
-    <!-- Fuente Roboto solicitada en tu teoría[cite: 7] -->
+    <title>Starbucks</title>
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    
-    <!-- Enlace al CSS global que estamos construyendo -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- NAVBAR: Conservamos la estructura de la Fase 1 y 2[cite: 5, 8] -->
     <header class="barra-navegacion">
-        <div class="lado-izquierdo">
+        <div class="bloque-izquierdo">
             <a href="index.html">
                 <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png" alt="Logo Starbucks" class="el-logo">
             </a>
-            <nav class="menu-principal">
+            <nav class="menu-enlaces">
+                <a href="index.html">INICIO</a>
                 <a href="menu.html">MENÚ</a>
                 <a href="rewards.html">REWARDS</a>
             </nav>
         </div>
         
-        <div class="lado-derecho">
-            <button class="boton-transparente">📍 Localizar Tienda</button>
-            <a href="logueo.html" id="boton-especial-login" class="boton-nav">Inicia Sesión</a>
+        <div class="bloque-derecho">
+            <a href="https://www.starbucks.com.mx/stores" class="enlace-tienda">Localiza tu tienda</a>            
+            <a href="login.html" id="boton-especial-login" class="boton-nav">Inicia Sesión</a>
             <a href="registro.html" class="boton-nav boton-negro">Únete ahora</a>
         </div>
     </header>
 
-    <!-- CONTENIDO PRINCIPAL DEL MENÚ -->
-    <main class="contenedor-del-sitio">
-        
-        <section class="encabezado-menu">
-            <p class="subtitulo-verde">¡Disfrútalos!</p>
-            <h1>Conoce nuestras bebidas y alimentos de temporada</h1>
-        </section>
+    <main class="contenedor-principal">
+            <section class="encabezado-titulo">
+                <p class="tagline-verde">¡Disfrútalos!</p>
+                <h1>Conoce nuestras bebidas y alimentos de temporada</h1>
+            </section>
 
-        <!-- SECCIÓN: BEBIDAS -->
-        <section class="seccion-menu">
-            <h2 class="titulo-categoria">Bebidas</h2>
-            <hr>
-            <div class="contenedor-flex-menu">
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
-                        <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FFlat%20White%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Bebidas Calientes">
+            <section class="seccion-categoria">
+                <h2 class="nombre-categoria">Bebidas</h2>
+                <hr class="linea-separadora">
+                <div class="grid-menu-circulos">
+                    <div class="item-categoria">
+                        <div class="contenedor-circulo">
+                            <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FFlat%20White%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Bebidas Calientes">
+                        </div>
+                        <p>Bebidas calientes</p>
                     </div>
-                    <p>Bebidas calientes</p>
-                </div>
-
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
-                        <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FMocha%20Frapp%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Frappuccino">
+                    <div class="item-categoria">
+                        <div class="contenedor-circulo">
+                            <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FMocha%20Frapp%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Frappuccino">
+                        </div>
+                        <p>Frappuccino®</p>
                     </div>
-                    <p>Frappuccino®</p>
-                </div>
-
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
-                        <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FIced%20Caramel%20Macchiato%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Bebidas Frías">
+                    <div class="item-categoria">
+                        <div class="contenedor-circulo">
+                            <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FIced%20Caramel%20Macchiato%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Bebidas Frías">
+                        </div>
+                        <p>Bebidas Frías</p>
                     </div>
-                    <p>Bebidas Frías</p>
-                </div>
-
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
-                        <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-02%2Fmatcha-green-tea-latte_1.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Té">
+                    <div class="item-categoria">
+                        <div class="contenedor-circulo">
+                            <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-02%2Fmatcha-green-tea-latte_1.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Té">
+                        </div>
+                        <p>Bebidas Base Té</p>
                     </div>
-                    <p>Bebidas Base Té</p>
-                </div>
-
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
-                        <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FCold%20Brew%20Vainilla%20Sweet%20Cream%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Cold Brew">
+                    <div class="item-categoria">
+                        <div class="contenedor-circulo">
+                            <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-03%2FCold%20Brew%20Vainilla%20Sweet%20Cream%20425x425%20sin%20fondo.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Cold Brew">
+                        </div>
+                        <p>Cold Brew</p>
                     </div>
-                    <p>Cold Brew</p>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- SECCIÓN: ALIMENTOS[cite: 6] -->
-        <section class="seccion-menu">
-            <h2 class="titulo-categoria">Alimentos</h2>
-            <hr>
-            <div class="contenedor-flex-menu">
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
+        <section class="seccion-categoria">
+            <h2 class="nombre-categoria">Alimentos</h2>
+            <hr class="linea-separadora">
+            <div class="grid-menu-circulos">
+                <div class="item-categoria">
+                    <div class="contenedor-circulo">
                         <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2022-02%2FSandwich%20Pavo%20Panela_1.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Alimentos">
                     </div>
                     <p>Elige tu complemento favorito</p>
@@ -96,13 +85,12 @@
             </div>
         </section>
 
-        <!-- SECCIÓN: CAFÉ EN GRANO[cite: 6] -->
-        <section class="seccion-menu">
-            <h2 class="titulo-categoria">Café en grano</h2>
-            <hr>
-            <div class="contenedor-flex-menu">
-                <div class="item-menu-circular">
-                    <div class="circulo-verde">
+        <section class="seccion-categoria">
+            <h2 class="nombre-categoria">Café en grano</h2>
+            <hr class="linea-separadora">
+            <div class="grid-menu-circulos">
+                <div class="item-categoria">
+                    <div class="contenedor-circulo">
                         <img src="https://djftrby1k8irl.cloudfront.net/s3fs-public/2024-08%2FCafe_en%20grano_Chiapas.png?auto=format,compress&q=70&crop=focalpoint&ar=1:1.0&w=180&fit=crop" alt="Café Grano">
                     </div>
                     <p>Elige tu café favorito</p>
@@ -112,7 +100,6 @@
 
     </main>
 
-    <!-- FOOTER DETALLADO (Basado en la Imagen 2) -->
     <footer class="pie-completo">
         <div class="enlaces-footer">
             <div class="columna-footer">
@@ -129,7 +116,6 @@
         </div>
         
         <div class="redes-sociales">
-            <!-- Representación de iconos sociales[cite: 5] -->
             <span class="icono">f</span>
             <span class="icono">ig</span>
             <span class="icono">x</span>

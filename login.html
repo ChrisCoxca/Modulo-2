@@ -2,32 +2,52 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Iniciar Sesión - Starbucks</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicia sesión - Starbucks</title>
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <!-- Reutilizamos la misma Navbar de index.html aquí -->
+<body class="body-login">
 
-    <div class="seccion-login">
-        <!-- Lado izquierdo con color sólido -->
-        <div class="columna-info-login">
-            <h1>Ingresa a tu cuenta 🌟</h1>
-        </div>
+    <header class="header-login">
+        <a href="index.html">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png" alt="Logo" class="logo-centrado">
+        </a>
+    </header>
+
+    <main class="contenedor-principal-login">
         
-        <!-- Lado derecho con el formulario centrado -->
-        <div class="columna-formulario">
+        <div class="tarjeta-login">
+            <h1>Inicia sesión</h1>
+            <p class="aviso-obligatorio"><span class="asterisco">*</span> Indica campo obligatorio</p>
+
             <form class="formulario-login">
-                <h2>¡Hola! Qué gusto verte</h2>
-                <div class="campo">
-                    <input type="email" placeholder="* Ingresa tu email" required>
+                <div class="campo-input">
+                    <input type="text" id="usuario" placeholder="* Nombre de usuario o correo" required>
                 </div>
-                <div class="campo">
-                    <input type="password" placeholder="* Ingresa tu contraseña" required>
+                <div class="campo-input">
+                    <input type="password" id="contrasena" placeholder="* Contraseña" required>
                 </div>
-                <a href="#" class="link-olvido">Olvidé mi contraseña</a>
-                <button type="submit" class="boton-verde-grande">Iniciar Sesión</button>
+
+                <a href="#" class="link-teal">Olvidé mi contraseña</a>
+
+                <div class="campo-check">
+                    <input type="checkbox" id="mantener">
+                    <label for="mantener">Mantener sesión iniciada</label>
+                </div>
+
+                <button type="submit" class="boton-teal-grande">Iniciar sesión</button>
             </form>
+
+            <div class="cta-rewards-login">
+                <h4>ÚNETE A STARBUCKS® REWARDS</h4>
+                <p>Únete a Starbucks® Rewards para ganar estrellas y canjearlas por tus bebidas y alimentos favoritos gratis, acceso anticipado a productos y más beneficios.</p>
+                <a href="registro.html" class="boton-blanco-outline">Crear cuenta</a>
+            </div>
         </div>
-    </div>
+
+    </main>
+
 </body>
 </html>

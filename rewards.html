@@ -3,120 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rewards - Starbucks Clon</title>
+    <title>Recompensas - Starbucks</title>
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="pagina-rewards">
 
-    <!-- NAVBAR: Mantenemos la estructura global[cite: 5, 8] -->
     <header class="barra-navegacion">
-        <div class="lado-izquierdo">
+        <div class="bloque-izquierdo">
             <a href="index.html">
                 <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png" alt="Logo Starbucks" class="el-logo">
             </a>
-            <nav class="menu-principal">
+            <nav class="menu-enlaces">
+                <a href="index.html">INICIO</a>
                 <a href="menu.html">MENÚ</a>
                 <a href="rewards.html">REWARDS</a>
             </nav>
         </div>
-        <div class="lado-derecho">
-            <button class="boton-transparente">📍 LOCALIZA TU TIENDA</button>
-            <a href="logueo.html" id="boton-especial-login" class="boton-nav">Inicia Sesión</a>
-            <a href="registro.html" class="boton-nav boton-negro">Únete Ahora</a>
+        <div class="bloque-derecho">
+            <a href="https://www.starbucks.com.mx/stores" class="enlace-tienda">Localiza tu tienda</a>
+            <a href="login.html" id="boton-especial-login" class="boton-nav">Inicia Sesión</a>
+            <a href="registro.html" class="boton-nav boton-negro">Únete ahora</a>
         </div>
     </header>
 
-    <!-- CONTENIDO DIVIDIDO (LAYOUT 50/50) -->
-    <div class="contenedor-rewards">
+    <main class="main-rewards">
         
-        <!-- COLUMNA IZQUIERDA: FIJA (STIKY/FIXED SEGÚN EL CASO)[cite: 5] -->
-        <aside class="columna-anuncio-verde">
-            <div class="contenido-fijo">
-                <img src="https://www.starbucks.com.mx/media/starbucks-rewards-logo_tcm53-83211_w1024_n.png" alt="Starbucks Rewards" class="logo-rewards-grande">
-                <h1>Holaaaaa, café gratis</h1>
-                <div class="botones-hero-rewards">
-                    <a href="logueo.html" class="boton-outline-blanco">Inicia Sesión</a>
-                    <a href="registro.html" class="boton-blanco-relleno">Únete Ahora</a>
+        <section class="hero-rewards">
+            <div class="columna-texto-rewards">
+                <h1>TU CAFÉ GRATIS <br> ESTÁ A UN TOQUE</h1>
+                <p>Únete ahora para empezar a ganar recompensas.</p>
+                <div class="grupo-botones-rewards">
+                    <a href="registro.html" class="boton-verde-rewards">Únete en la app</a>
+                    <a href="#" class="link-online">O únete en línea</a>
                 </div>
-                <!-- Imagen del celular con estrellas de tu captura -->
-                <img src="https://www.starbucks.com.mx/media/rewards-mobile_tcm53-83212_w1024_n.png" alt="Celular Starbucks" class="img-celular-rewards">
             </div>
-        </aside>
+            <div class="columna-imagen-rewards">
+                <img src="https://stories.starbucks.com/uploads/sites/21/2024/09/SR-2-1.png" alt="Celular Starbucks Rewards">
+            </div>
+        </section>
 
-        <!-- COLUMNA DERECHA: CON SCROLL[cite: 6] -->
-        <main class="columna-info-beneficios">
+        <section class="seccion-pasos-rewards">
+            <h2 class="titulo-centrado">EMPEZAR ES MUY FÁCIL</h2>
+            <p class="subtitulo-centrado">Gana estrellas y obtén recompensas en unos sencillos pasos.</p>
             
-            <!-- Bloque 1: Estrellas -->
-            <section class="seccion-recompensas color-hueso">
-                <h2>Tus cafés se convierten en estrellas y recompensas increíbles</h2>
-                <div class="grid-estrellas">
-                    <div class="item-estrella">
-                        <img src="https://www.starbucks.com.mx/media/stars-1_tcm53-83221_w1024_n.png" alt="Estrella 1">
-                        <p>Obtén una estrella por cada $10 pagando con Starbucks Card.</p>
-                    </div>
-                    <div class="item-estrella">
-                        <img src="https://www.starbucks.com.mx/media/stars-2_tcm53-83222_w1024_n.png" alt="Estrella 2">
-                        <p>U obtén una estrella por cada $20 pagando con efectivo o tarjeta bancaria.</p>
-                    </div>
+            <div class="cuadrícula-pasos">
+                <div class="paso-item">
+                    <img src="https://rewards.starbucks.co.th/static/media/img-box2-Getting-started-is-easy-01-600.66a74e3523df5fa8f968.png" alt="Paso 1">
+                    <h3>Crea una cuenta</h3>
+                    <p>Para empezar, únete ahora. También puedes unirte desde la aplicación para acceder a todos los beneficios de Starbucks® Rewards.</p>
                 </div>
-            </section>
+                <div class="paso-item">
+                    <img src="https://www.starbucks.de/sites/starbucks-de-pwa/files/styles/c01_vertical_card_1287x1792/public/2024-10/EN.png.webp?h=26a6f53e&itok=Kb8n6KFa" alt="Paso 2">
+                    <h3>Ordena y paga como quieras</h3>
+                    <p>Usa efectivo, tarjeta de crédito/débito o ahorra tiempo pagando directamente desde la app. Ganarás estrellas de todas las formas.</p>
+                </div>
+                <div class="paso-item">
+                    <img src="https://www.starbucks.de/sites/starbucks-de-pwa/files/styles/c05_tabbed_525x416/public/2020-07/Rewards_C05-Hand_new.png.webp?h=530f44aa&itok=F3sJNQI4" alt="Paso 3">
+                    <h3>Gana estrellas, obtén recompensas</h3>
+                    <p>A medida que ganes estrellas, podrás canjearlas por recompensas, como bebidas gratis, comida y más. ¡Empieza con solo 25 estrellas!</p>
+                </div>
+            </div>
+        </section>
 
-            <!-- Bloque 2: Cómo funciona -->
-            <section class="seccion-recompensas">
-                <h2>Obtén estrellas y gana recompensas</h2>
-                <p>Así es como funciona:</p>
-                <div class="pasos-rewards">
-                    <div class="paso">
-                        <span class="numero">1</span>
-                        <p>Descarga la App y regístrate.</p>
-                    </div>
-                    <div class="paso">
-                        <span class="numero">2</span>
-                        <p>Ordena y disfruta de tu café favorito.</p>
-                    </div>
-                </div>
-            </section>
+        <section class="seccion-favoritos">
+            <h2 class="titulo-centrado">OBTÉN TUS FAVORITOS GRATIS</h2>
+            
+            <div class="selector-estrellas">
+                <button class="tab-estrella active">25 <span class="estrella-mini">★</span></button>
+                <button class="tab-estrella">100 <span class="estrella-mini">★</span></button>
+                <button class="tab-estrella">200 <span class="estrella-mini">★</span></button>
+                <button class="tab-estrella">300 <span class="estrella-mini">★</span></button>
+                <button class="tab-estrella">400 <span class="estrella-mini">★</span></button>
+            </div>
 
-            <!-- Bloque 3: Beneficios Nivel Green -->
-            <section class="seccion-recompensas color-hueso">
-                <h3>Únete a Starbucks Rewards y desbloquea beneficios al ser socio Nivel Green</h3>
-                <div class="iconos-beneficios-grid">
-                    <div class="beneficio">
-                        <img src="https://www.starbucks.com.mx/media/green-1_tcm53-83223_w1024_n.png" alt="Lanzamientos">
-                        <p>Disfruta antes que nadie de lanzamientos exclusivos</p>
-                    </div>
-                    <div class="beneficio">
-                        <img src="https://www.starbucks.com.mx/media/green-2_tcm53-83224_w1024_n.png" alt="Rellena">
-                        <p>Rellena tu vaso de café del día</p>
-                    </div>
+            <div class="display-favorito">
+                <div class="panel-imagen-favorito">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp_UxdPIjtjLu12hinndvSlKqRv0wB0I1jaQ&s" alt="Café de cortesía">
                 </div>
-            </section>
+                <div class="panel-texto-favorito">
+                    <h3>Personaliza tu bebida</h3>
+                    <p>Haz que tu bebida sea perfecta con un shot extra de espresso, leche vegetal o un toque de tu jarabe favorito.</p>
+                </div>
+            </div>
+        </section>
 
-            <!-- FOOTER DENTRO DEL SCROLL (Como en tu captura)[cite: 5] -->
-            <footer class="pie-rewards">
-                <div class="footer-grid">
-                    <div class="col">
-                        <h4>Sobre nosotros</h4>
-                        <a href="#">Historias Starbucks</a>
-                    </div>
-                    <div class="col">
-                        <h4>Atención al cliente</h4>
-                        <a href="#">Contáctanos</a>
-                        <a href="#">Facturas Electrónicas</a>
-                        <a href="#">Formas de comprar</a>
-                    </div>
+        <section class="seccion-extras">
+            <h2 class="titulo-centrado">EXTRAS SIN FIN</h2>
+            <p class="subtitulo-centrado">Unirte a Starbucks® Rewards significa desbloquear beneficios exclusivos. Disfruta de pedidos fáciles, recompensas deliciosas y, por supuesto, café gratis.</p>
+            
+            <div class="cuadrícula-extras">
+                <div class="extra-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBe-8TbuLV8yy4Ts8giBLVsHrSyDjGUQdCeA&s" alt="Regalos">
+                    <h3>Regalos Divertidos</h3>
+                    <p>No solo puedes canjear tus estrellas por bebidas gratis, ¡también recibes una cortesía el día de tu cumpleaños!</p>
                 </div>
-                <div class="social-links-footer">
-                    <span>f</span> <span>ig</span> <span>x</span> <span>yt</span>
+                <div class="extra-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyhUNmO_nV5wOphJDk6AMK0oQxbus2exFR1w&s" alt="Ordena antes">
+                    <h3>Ordena y paga por adelantado</h3>
+                    <p>Domina el arte de las prisas. Ordena con anticipación y paga a través de la app para una recolección sin filas.</p>
                 </div>
-                <div class="legales-finales">
-                    <a href="#">Accesibilidad web</a> | <a href="#">Aviso de privacidad</a> | <a href="#">Condiciones de uso</a>
-                    <p>© 2026 Starbucks Coffee Company.</p>
+                <div class="extra-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEWaNgSk9Z6Vp2h04PWnxWcWH7zkhUIBYSEA&s" alt="Más rápido">
+                    <h3>Llega al gratis más rápido</h3>
+                    <p>Duplica tus estrellas instantáneamente en días seleccionados con desafíos y juegos de Estrellas de Bonificación.</p>
                 </div>
-            </footer>
-        </main>
-    </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-completo">
+        <div class="enlaces-footer">
+            <div class="columna-footer">
+                <h4>Sobre Nosotros</h4>
+                <a href="#">Trabaja con nosotros</a>
+                <a href="#">Historias Starbucks</a>
+            </div>
+            <div class="columna-footer">
+                <h4>Atención al cliente</h4>
+                <a href="#">Contáctanos</a>
+                <a href="#">Facturas Electrónicas</a>
+                <a href="#">Formas de comprar</a>
+            </div>
+        </div>
+        
+        <div class="redes-sociales">
+            <span class="icono">f</span>
+            <span class="icono">ig</span>
+            <span class="icono">x</span>
+            <span class="icono">yt</span>
+        </div>
+
+        <div class="links-legales">
+            <a href="#">Accesibilidad Web</a> | 
+            <a href="#">Aviso de Privacidad</a> | 
+            <a href="#">Condiciones de uso</a> | 
+            <a href="#">Mapa del sitio</a>
+            <p>© 2026 Starbucks Coffee Company. Todos los derechos reservados.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
